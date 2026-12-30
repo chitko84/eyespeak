@@ -1,0 +1,12 @@
+{
+  "name": "EyeSpeak",
+  "description": "An accessible communication app for paralyzed individuals using camera-based eye tracking and blink detection.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ],
+  "majorCapabilities": [
+    "Vision-based Interaction",
+    "Predictive Communication"
+  ]
+}

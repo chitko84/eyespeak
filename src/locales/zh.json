@@ -1,0 +1,37 @@
+{
+  "common": {
+    "save": "保存",
+    "cancel": "取消",
+    "delete": "删除",
+    "clear": "清除",
+    "export": "导出",
+    "import": "导入",
+    "settings": "设置",
+    "privacy": "隐私",
+    "caregiver": "照看者",
+    "history": "历史",
+    "calibration": "校准",
+    "quality": "质量"
+  },
+  "settings": {
+    "voice_profile": "声音配置文件",
+    "language": "语言",
+    "theme": "主题",
+    "speed": "速度",
+    "pitch": "音高",
+    "preview_voice": "预览声音"
+  },
+  "privacy": {
+    "clear_data": "清除所有数据",
+    "clear_warning": "这将永久删除您的所有设置、历史记录和校准数据。",
+    "export_data": "导出数据",
+    "import_data": "导入数据",
+    "local_only": "仅本地模式",
+    "local_only_desc": "切勿将使用分析发送到云端。",
+    "data_stats": "数据统计",
+    "size": "数据大小",
+    "last_cleared": "上次清除",
+    "report": "隐私报告",
+    "report_desc": "EyeSpeak 存储哪些数据？"
+  }
+}

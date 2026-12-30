@@ -1,0 +1,37 @@
+{
+  "common": {
+    "save": "Guardar",
+    "cancel": "Cancelar",
+    "delete": "Eliminar",
+    "clear": "Limpiar",
+    "export": "Exportar",
+    "import": "Importar",
+    "settings": "Ajustes",
+    "privacy": "Privacidad",
+    "caregiver": "Cuidador",
+    "history": "Historial",
+    "calibration": "Calibración",
+    "quality": "Calidad"
+  },
+  "settings": {
+    "voice_profile": "Perfil de voz",
+    "language": "Idioma",
+    "theme": "Tema",
+    "speed": "Velocidad",
+    "pitch": "Tono",
+    "preview_voice": "Vista previa"
+  },
+  "privacy": {
+    "clear_data": "Borrar todos los datos",
+    "clear_warning": "Esto eliminará permanentemente todos sus ajustes, historial y datos de calibración.",
+    "export_data": "Exportar datos",
+    "import_data": "Importar datos",
+    "local_only": "Modo solo local",
+    "local_only_desc": "Nunca enviar análisis de uso a la nube.",
+    "data_stats": "Estadísticas de datos",
+    "size": "Tamaño de datos",
+    "last_cleared": "Última limpieza",
+    "report": "Informe de privacidad",
+    "report_desc": "¿Qué datos almacena EyeSpeak?"
+  }
+}

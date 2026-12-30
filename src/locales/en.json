@@ -1,0 +1,48 @@
+{
+  "common": {
+    "save": "Save",
+    "cancel": "Cancel",
+    "delete": "Delete",
+    "clear": "Clear",
+    "export": "Export",
+    "import": "Import",
+    "settings": "Settings",
+    "privacy": "Privacy",
+    "caregiver": "Caregiver",
+    "history": "History",
+    "calibration": "Calibration",
+    "quality": "Quality"
+  },
+  "settings": {
+    "voice_profile": "Voice Profile",
+    "language": "Language",
+    "theme": "Theme",
+    "speed": "Speed",
+    "pitch": "Pitch",
+    "preview_voice": "Preview Voice"
+  },
+  "privacy": {
+    "clear_data": "Clear All Data",
+    "clear_warning": "This will permanently delete all your settings, history, and calibration data.",
+    "export_data": "Export Data",
+    "import_data": "Import Data",
+    "local_only": "Local-only Mode",
+    "local_only_desc": "Never send usage analytics to the cloud.",
+    "data_stats": "Data Stats",
+    "size": "Data Size",
+    "last_cleared": "Last Cleared",
+    "report": "Privacy Report",
+    "report_desc": "What data does EyeSpeak store?"
+  },
+  "caregiver": {
+    "mode_title": "Caregiver Mode",
+    "password_protect": "Password Protected",
+    "enter_password": "Enter Caregiver Password",
+    "history_log": "Patient Communication History",
+    "recommendations": "System Recommendations",
+    "recalibration_needed": "Calibration quality is low. Recalibration is recommended.",
+    "export_medical": "Export Medical Report",
+    "daily_goals": "Daily Usage Goals",
+    "reminders": "Reminders"
+  }
+}
